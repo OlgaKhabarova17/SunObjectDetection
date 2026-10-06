@@ -3,6 +3,8 @@
   <img src="assets/sun.jpg" width="320" alt="Корональная дыра на снимке SDO/AIA. PIA21067 «Earth-Directed Coronal Hole» из каталога NASA Photojournal">
 </p>
 
+<h4 align="center"> PIA21067 «Earth-Directed Coronal Hole» из каталога NASA Photojournal:
+https://photojournal.jpl.nasa.gov/catalog/PIA21067<h4>
 <h1 align="center">Шумные каталоги как разметка</h1>
 
 
