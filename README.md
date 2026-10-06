@@ -1,8 +1,3 @@
-
-<p align="center">
-  <img src="assets/sun.jpg" width="320" alt="Корональная дыра на снимке SDO/AIA. PIA21067 «Earth-Directed Coronal Hole» из каталога NASA Photojournal">
-</p>
-
 <p align="center">
   <img src="assets/sun.jpg" width="380" alt="Корональная дыра на снимке SDO/AIA">
   <br>
