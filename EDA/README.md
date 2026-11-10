@@ -74,27 +74,6 @@ python -m pip install numpy pandas matplotlib ipython jupyter
 jupyter notebook EDA.ipynb
 ```
 
-Ноутбук ожидает сохранённые результаты относительно директории запуска:
-
-```text
-.
-├── EDA.ipynb
-└── results/
-    └── mark_pairs/
-        ├── area_totals.csv
-        ├── image_quality.csv
-        ├── provenance.csv
-        ├── radial_profiles.csv
-        ├── channel_correlations.csv
-        ├── segmentation_summary.csv
-        ├── region_areas.csv
-        ├── threshold_sensitivity.csv
-        ├── hmi_corpus_inventory.csv
-        ├── excluded_epochs.json           # необязательно
-        └── representative_channels.png    # необязательно
-```
-
-**Важно:** эти CSV-файлы должны быть получены заранее. Без них первая кодовая ячейка завершится ошибкой `FileNotFoundError`. Необязательные JSON и PNG используются для отчёта об исключённых наблюдениях и показа примера снимков.
 
 ## Ограничения и следующие шаги
 
